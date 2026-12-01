@@ -216,12 +216,13 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-### Step 4: Create a Login Account
+
+### Step 4: Create a Demo Login Account
 
 Before accessing the application, create your own local account:
 
 ```bash
-python setup_demo_user.py
+python setup_demo_users.py
 ```
 
 Enter a username and a password containing at least 12 characters.
@@ -229,6 +230,7 @@ Enter a username and a password containing at least 12 characters.
 The account will be created in your local SQLite database. Passwords are stored as salted hashes rather than plaintext.
 
 For demonstration and assessment purposes, users can create their own local demo account to explore the Student Performance Tracking System. No login credentials are provided in the public repository.
+
 
 ### Step 5: Run the Application
 
