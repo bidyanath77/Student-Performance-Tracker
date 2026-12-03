@@ -76,6 +76,10 @@ def get_deleted_students():
 
 # Restore one student from the Recycle Bin
 def restore_student(student_id):
+        # Validate student ID
+    if type(student_id) is not int or student_id <= 0:
+        raise ValueError("Student ID must be a positive integer.")
+    
     with closing(sqlite3.connect(DATABASE_NAME)) as conn, conn:
         conn.execute("BEGIN IMMEDIATE")
         create_recycle_bin(conn)
