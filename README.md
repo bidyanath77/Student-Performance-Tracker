@@ -261,30 +261,51 @@ The application initialises the main student table when it starts. The Recycle B
 
 ## Testing and Quality Assurance
 
-The team developed tests and performed feature reviews during development.
+The Student Performance Tracking System was tested collaboratively throughout the Agile development sprints to evaluate its functionality, reliability, input validation, security, and integration.
 
-The project includes tests for areas such as:
+The team used Pytest for automated testing, alongside manual testing of application features and user workflows.
 
-- Database operations
-- Student forms and validation
-- Performance analytics
-- Authentication
-- Dashboard behaviour
-- Student updates and deletion
-- Find and Filter functionality
-- Student Recovery
+### System Testing Coverage
 
-Integration testing is particularly important because features developed in separate modules are brought together in `app.py`.
+Testing was conducted across the main components of the application:
 
-Where pytest is installed and configured, tests can be run from the project directory using:
+| Component | Testing Focus |
+|---|---|
+| Database and CRUD Operations | Student record creation, retrieval, updating, and deletion |
+| Student Forms | Input validation, boundary values, and invalid data handling |
+| Authentication and Login | User registration, login validation, and password verification |
+| Dashboard and User Interface | Dashboard metrics, navigation, and data display |
+| Find Student | Search by student ID, name, and partial matches |
+| Filter Students | Filtering by marks, attendance, and study hours |
+| Recovery and Recycle Bin | Deleted student records, restoration, and input validation |
+| Session Security | Access restrictions, login sessions, and logout |
+| Integration Testing | Interaction between student records, forms, and Recovery functionality |
+
+### Automated Testing Results
+
+During Sprint 5 regression testing on 24 November 2026, the team recorded **72 automated tests passed**, with zero failures.
+
+Following further development and integration, the final GitHub project contains **79 automated test cases**, covering the main components of the system.
+
+The 72 passing tests are the documented result from an earlier project version. The 79-test figure represents the automated tests included in the final repository, rather than a separately verified full-suite pass result.
+
+### Running the Automated Tests
+
+The complete test suite can be executed using Pytest.
+
+Install Pytest:
 
 ```bash
-python -m pytest
+python -m pip install pytest
 ```
 
-The complete merged version should be verified for login, adding and viewing students, editing, Find, Filter, deletion, restoration and dashboard updates.
+Run all automated tests:
 
-An overall test pass rate is not reported here because a verified result for the final merged version has not been supplied.
+```bash
+python -m pytest -v
+```
+
+The testing process helped the team identify potential issues, validate system behaviour, and assess integration between the application's components throughout development.
 
 ## Security, Privacy and Responsible Use
 
